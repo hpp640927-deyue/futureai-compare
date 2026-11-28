@@ -1,5 +1,21 @@
 [
   {
+    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+    "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+    "source": "TechCrunch AI",
+    "date": "2026-11-28T17:46:47+00:00",
+    "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+    "category": "模型更新"
+  },
+  {
+    "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+    "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+    "source": "TechCrunch AI",
+    "date": "2026-11-28T14:00:00+00:00",
+    "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+    "category": "模型更新"
+  },
+  {
     "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
     "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Our 2027 Innovators Under 35 competition is now open Every year, MIT Technology Re",
     "source": "MIT Technology Review",
@@ -462,21 +478,5 @@
     "date": "2026-11-21T21:07:42+00:00",
     "url": "https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/",
     "category": "產業趨勢"
-  },
-  {
-    "title": "Here are the top AI agents that can live in your text messages",
-    "summary": "We created a list of the most notable AI agents that can live in your text messages, from general assistants to agents designed for families, travel, and work.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-21T17:00:00+00:00",
-    "url": "https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/",
-    "category": "AI 工具"
-  },
-  {
-    "title": "Is selling an AI version of your face to this microdrama startup the future of Hollywood?",
-    "summary": "An actor has licensed his face to a microdrama startup — in a trend that's already popular in China. Experts question the long-term consequences if this becomes a trend in Hollywood, too.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-21T16:00:00+00:00",
-    "url": "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/",
-    "category": "其他"
   }
 ]
