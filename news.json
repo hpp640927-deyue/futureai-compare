@@ -1,5 +1,13 @@
 [
   {
+    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+    "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+    "source": "TechCrunch AI",
+    "date": "2026-11-28T20:45:00+00:00",
+    "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "category": "模型更新"
+  },
+  {
     "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
     "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
     "source": "TechCrunch AI",
@@ -470,13 +478,5 @@
     "date": "2026-11-21T21:37:10+00:00",
     "url": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
     "category": "AI 工具"
-  },
-  {
-    "title": "A tale of two Nvidias",
-    "summary": "We got two very different pictures of Nvidia — the company’s latest earnings report vs. the tech executives loudly calling for Jensen Huang’s return.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-21T21:07:42+00:00",
-    "url": "https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/",
-    "category": "產業趨勢"
   }
 ]
