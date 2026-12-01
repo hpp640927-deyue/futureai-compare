@@ -1,5 +1,149 @@
 [
   {
+    "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+    "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+    "source": "TechCrunch AI",
+    "date": "2026-11-30T21:17:40+00:00",
+    "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+    "category": "模型更新"
+  },
+  {
+    "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+    "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+    "source": "TechCrunch AI",
+    "date": "2026-11-30T20:09:28+00:00",
+    "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+    "category": "模型更新"
+  },
+  {
+    "title": "AI has helped crack the No. 1 problem in math. What now?",
+    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a math",
+    "source": "MIT Technology Review",
+    "date": "2026-11-30T18:19:07+00:00",
+    "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+    "category": "AI 工具"
+  },
+  {
+    "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+    "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+    "source": "TechCrunch AI",
+    "date": "2026-11-30T17:00:00+00:00",
+    "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+    "category": "其他"
+  },
+  {
+    "title": "How agents are reshaping software engineering",
+    "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+    "source": "Google AI Blog",
+    "date": "2026-11-30T17:00:00+00:00",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+    "category": "模型更新"
+  },
+  {
+    "title": "Google backtracks on controversial AI training policy",
+    "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+    "source": "TechCrunch AI",
+    "date": "2026-11-30T16:44:41+00:00",
+    "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+    "category": "產業趨勢"
+  },
+  {
+    "title": "Here’s what you need to know about AI’s potential threat to encryption",
+    "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to ",
+    "source": "MIT Technology Review",
+    "date": "2026-11-30T16:40:30+00:00",
+    "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+    "category": "其他"
+  },
+  {
+    "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+    "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+    "source": "TechCrunch AI",
+    "date": "2026-11-30T16:15:45+00:00",
+    "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+    "category": "產業趨勢"
+  },
+  {
+    "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+    "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+    "source": "TechCrunch AI",
+    "date": "2026-11-30T15:59:45+00:00",
+    "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+    "category": "模型更新"
+  },
+  {
+    "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+    "summary": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
+    "source": "TechCrunch AI",
+    "date": "2026-11-30T15:45:19+00:00",
+    "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+    "category": "其他"
+  },
+  {
+    "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+    "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
+    "source": "TechCrunch AI",
+    "date": "2026-11-30T15:05:53+00:00",
+    "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+    "category": "AI 工具"
+  },
+  {
+    "title": "We're rolling out a new model training control for Search Services History.",
+    "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+    "source": "Google AI Blog",
+    "date": "2026-11-30T15:00:00+00:00",
+    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+    "category": "模型更新"
+  },
+  {
+    "title": "This startup uses AI to predict building and bridge collapses from space",
+    "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts.",
+    "source": "TechCrunch AI",
+    "date": "2026-11-30T14:23:06+00:00",
+    "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+    "category": "其他"
+  },
+  {
+    "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+    "summary": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
+    "source": "TechCrunch AI",
+    "date": "2026-11-30T14:11:43+00:00",
+    "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+    "category": "其他"
+  },
+  {
+    "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+    "summary": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
+    "source": "TechCrunch AI",
+    "date": "2026-11-30T13:47:50+00:00",
+    "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+    "category": "AI 工具"
+  },
+  {
+    "title": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
+    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI learns from us. How can we learn from AI? In this excerpt from their new book, ",
+    "source": "MIT Technology Review",
+    "date": "2026-11-30T13:10:00+00:00",
+    "url": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/",
+    "category": "其他"
+  },
+  {
+    "title": "Greater Zurich: A frontier lab for physical AI",
+    "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense",
+    "source": "MIT Technology Review",
+    "date": "2026-11-30T13:00:00+00:00",
+    "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+    "category": "其他"
+  },
+  {
+    "title": "AI learns from us. How can we learn from AI?",
+    "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction R",
+    "source": "MIT Technology Review",
+    "date": "2026-11-30T10:00:00+00:00",
+    "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+    "category": "其他"
+  },
+  {
     "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
     "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
     "source": "TechCrunch AI",
@@ -73,7 +217,7 @@
   },
   {
     "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-    "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
+    "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand, and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
     "source": "TechCrunch AI",
     "date": "2026-11-26T20:03:54+00:00",
     "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
@@ -334,149 +478,5 @@
     "date": "2026-11-24T11:00:00+00:00",
     "url": "https://www.technologyreview.com/2026/11/24/1149622/data-centers-natural-gas/",
     "category": "AI 工具"
-  },
-  {
-    "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
-    "summary": "As AI-generated code piles up, Anthropic's new developer tools aim to eliminate another bottleneck by letting agents handle routine approvals.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-23T22:05:50+00:00",
-    "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
-    "category": "模型更新"
-  },
-  {
-    "title": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
-    "summary": "Think you know where the market is headed? A startup called Supertake lets you put money behind your ideas without having to pick the stocks yourself.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-23T22:02:05+00:00",
-    "url": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/",
-    "category": "產業趨勢"
-  },
-  {
-    "title": "Elon Musk and others rejoice as Jensen Huang is reinstated at Nvidia amid scandal",
-    "summary": "\"The mistake has been corrected,\" Elon Musk chimed in.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-23T21:47:41+00:00",
-    "url": "https://techcrunch.com/2026/11/23/elon-musk-and-others-rejoice-as-jensen-huang-is-reinstated-at-nvidia-amid-scandal/",
-    "category": "其他"
-  },
-  {
-    "title": "Megaspeed, the company at the center of the Jensen Huang scandal, appears headed for a US blacklist",
-    "summary": "Megaspeed, which was previously led by Alice Huang, would be barred from doing business with U.S. companies unless those companies attained a special license from the federal government.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-23T21:25:42+00:00",
-    "url": "https://techcrunch.com/2026/11/23/megaspeed-the-company-at-the-center-of-the-jensen-huang-scandal-appears-headed-for-a-u-s-blacklist/",
-    "category": "AI 工具"
-  },
-  {
-    "title": "Nvidia employees greet Jensen Huang like a hero as he returns to company’s HQ",
-    "summary": "\"I'm going to be a better CEO the second time around,\" Huang told employees.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-23T20:38:53+00:00",
-    "url": "https://techcrunch.com/2026/11/23/nvidia-employees-greet-jensen-huang-like-a-hero-as-he-returns-to-companys-hq/",
-    "category": "產業趨勢"
-  },
-  {
-    "title": "Google Search’s AI Mode can now tap into Drive and Wallet for more personalized responses",
-    "summary": "By bringing Personal Intelligence in AI Mode to Drive, Wallet, and the Gemini app, Google is leveraging the wealth of user data that's already within its ecosystem",
-    "source": "TechCrunch AI",
-    "date": "2026-11-23T19:14:46+00:00",
-    "url": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/",
-    "category": "模型更新"
-  },
-  {
-    "title": "Jensen Huang scheduled to testify next week in Senate following reinstatement as Nvidia CEO",
-    "summary": "The public hearing follows bipartisan calls for Huang to testify about the affair with the suspected Chinese spy.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-23T18:12:22+00:00",
-    "url": "https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo/",
-    "category": "其他"
-  },
-  {
-    "title": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
-    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Before going public last week, Anthropic named the possibility that AI could be co",
-    "source": "MIT Technology Review",
-    "date": "2026-11-23T17:36:08+00:00",
-    "url": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
-    "category": "AI 工具"
-  },
-  {
-    "title": "Amazon snaps up Decart’s AI optimization tech for $7.5B as it prepares to sell Trainium chips",
-    "summary": "Amazon is acquiring Decart’s AI optimization technology and research team in a reported $7.5 billion deal.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-23T17:14:23+00:00",
-    "url": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/",
-    "category": "其他"
-  },
-  {
-    "title": "A more tailored Google Search that’s uniquely yours",
-    "summary": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode.",
-    "source": "Google AI Blog",
-    "date": "2026-11-23T17:00:00+00:00",
-    "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-    "category": "模型更新"
-  },
-  {
-    "title": "Jensen Huang isn’t out of the woods yet",
-    "summary": "Tech leaders should be clear-eyed about all the problems likely to come with Huang's reinstatement.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-23T16:57:40+00:00",
-    "url": "https://techcrunch.com/2026/11/23/jensen-huang-isnt-out-of-the-woods-yet/",
-    "category": "其他"
-  },
-  {
-    "title": "Trump reportedly called into Nvidia board meeting to advocate for Huang’s return",
-    "summary": "\"I spoke to them, let me put it that way … And I convinced them,\" the president told CNBC.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-23T16:39:10+00:00",
-    "url": "https://techcrunch.com/2026/11/23/trump-reportedly-called-into-nvidia-board-meeting-to-advocate-for-huangs-return/",
-    "category": "其他"
-  },
-  {
-    "title": "Trump endorses Jensen Huang’s return to Nvidia, says US has no evidence of wrongdoing",
-    "summary": "The president cited the U.S. attorney general in defending Huang's return, while urging Nvidia to continue its export-control investigation.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-23T15:04:01+00:00",
-    "url": "https://techcrunch.com/2026/11/23/trump-endorses-jensen-huangs-return-to-nvidia-says-us-has-no-evidence-of-wrongdoing/",
-    "category": "其他"
-  },
-  {
-    "title": "Sierra doubles valuation to $30B within six months as demand for AI in CX takes off",
-    "summary": "Enterprise customer experience company Sierra, co-founded by former Salesforce co-CEO Bret Taylor, said on Monday that it has raised $1.75 billion in a Series F round.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-23T14:43:03+00:00",
-    "url": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/",
-    "category": "產業趨勢"
-  },
-  {
-    "title": "Nvidia reverses course and brings Jensen Huang back as CEO",
-    "summary": "The stunning reversal was supported by senior officials in the U.S. government.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-23T14:21:59+00:00",
-    "url": "https://techcrunch.com/2026/11/23/nvidia-reverses-course-and-brings-jensen-huang-back-as-ceo/",
-    "category": "其他"
-  },
-  {
-    "title": "The Download: AI’s judgment problem and carbon removal’s crop threat",
-    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The most misunderstood graph in AI just got a major update A new report from the A",
-    "source": "MIT Technology Review",
-    "date": "2026-11-23T13:10:00+00:00",
-    "url": "https://www.technologyreview.com/2026/11/23/1149548/the-download-ai-judgment-problem-carbon-removal-crop-threat/",
-    "category": "其他"
-  },
-  {
-    "title": "Why using rocks for carbon removal could eventually reduce crop growth",
-    "summary": "Tech companies are investing a lot of hope and money in rocks. Google, Microsoft, and others have committed hundreds of millions of dollars to get startups to spread crushed basalt, olivine, or other alkaline materials a",
-    "source": "MIT Technology Review",
-    "date": "2026-11-23T11:00:00+00:00",
-    "url": "https://www.technologyreview.com/2026/11/23/1149392/why-using-rocks-for-carbon-removal-could-eventually-reduce-crop-growth/",
-    "category": "其他"
-  },
-  {
-    "title": "How Notable Capital, GIC, and Baillie Gifford bet big on Anthropic before its IPO",
-    "summary": "Three significant backers share what gave them conviction to bet billions on Anthropic.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-23T01:25:53+00:00",
-    "url": "https://techcrunch.com/2026/11/22/how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthropic-before-its-ipo/",
-    "category": "其他"
   }
 ]
