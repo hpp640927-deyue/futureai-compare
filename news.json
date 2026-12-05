@@ -1,5 +1,61 @@
 [
   {
+    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+    "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+    "source": "TechCrunch AI",
+    "date": "2026-12-05T01:29:08+00:00",
+    "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+    "category": "產業趨勢"
+  },
+  {
+    "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+    "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-05T00:14:47+00:00",
+    "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+    "category": "模型更新"
+  },
+  {
+    "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+    "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-04T22:07:35+00:00",
+    "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+    "category": "其他"
+  },
+  {
+    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+    "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-04T21:02:42+00:00",
+    "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+    "category": "模型更新"
+  },
+  {
+    "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+    "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-04T18:52:15+00:00",
+    "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+    "category": "其他"
+  },
+  {
+    "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international r",
+    "source": "MIT Technology Review",
+    "date": "2026-12-04T13:10:00+00:00",
+    "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+    "category": "產業趨勢"
+  },
+  {
+    "title": "The biggest obstacle to runaway AI is paying for compute",
+    "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-04T13:00:00+00:00",
+    "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+    "category": "其他"
+  },
+  {
     "title": "Here’s how AI is hijacking the drug industry from the inside",
     "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in ",
     "source": "MIT Technology Review",
@@ -421,62 +477,6 @@
     "source": "TechCrunch AI",
     "date": "2026-12-01T08:00:00+00:00",
     "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
-    "category": "其他"
-  },
-  {
-    "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-    "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-30T21:17:40+00:00",
-    "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-    "category": "模型更新"
-  },
-  {
-    "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-    "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-30T20:09:28+00:00",
-    "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-    "category": "模型更新"
-  },
-  {
-    "title": "AI has helped crack the No. 1 problem in math. What now?",
-    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a math",
-    "source": "MIT Technology Review",
-    "date": "2026-11-30T18:19:07+00:00",
-    "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-    "category": "AI 工具"
-  },
-  {
-    "title": "How agents are reshaping software engineering",
-    "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
-    "source": "Google AI Blog",
-    "date": "2026-11-30T17:00:00+00:00",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-    "category": "模型更新"
-  },
-  {
-    "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-    "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-30T17:00:00+00:00",
-    "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-    "category": "其他"
-  },
-  {
-    "title": "Google backtracks on controversial AI training policy",
-    "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
-    "source": "TechCrunch AI",
-    "date": "2026-11-30T16:44:41+00:00",
-    "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-    "category": "產業趨勢"
-  },
-  {
-    "title": "Here’s what you need to know about AI’s potential threat to encryption",
-    "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to ",
-    "source": "MIT Technology Review",
-    "date": "2026-11-30T16:40:30+00:00",
-    "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
     "category": "其他"
   }
 ]
