@@ -1,5 +1,21 @@
 [
   {
+    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+    "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-05T18:51:03+00:00",
+    "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+    "category": "其他"
+  },
+  {
+    "title": "Jensen Huang does not recall",
+    "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-05T16:45:11+00:00",
+    "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+    "category": "其他"
+  },
+  {
     "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
     "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
     "source": "TechCrunch AI",
@@ -461,22 +477,6 @@
     "source": "MIT Technology Review",
     "date": "2026-12-01T10:25:16+00:00",
     "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-    "category": "其他"
-  },
-  {
-    "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-    "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-01T08:30:00+00:00",
-    "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
-    "category": "模型更新"
-  },
-  {
-    "title": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
-    "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-01T08:00:00+00:00",
-    "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
     "category": "其他"
   }
 ]
