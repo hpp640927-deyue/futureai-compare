@@ -1,5 +1,13 @@
 [
   {
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-05T20:22:40+00:00",
+    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "category": "模型更新"
+  },
+  {
     "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
     "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
     "source": "TechCrunch AI",
@@ -469,14 +477,6 @@
     "source": "MIT Technology Review",
     "date": "2026-12-01T12:00:00+00:00",
     "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-    "category": "其他"
-  },
-  {
-    "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-    "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of spe",
-    "source": "MIT Technology Review",
-    "date": "2026-12-01T10:25:16+00:00",
-    "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
     "category": "其他"
   }
 ]
