@@ -1,5 +1,29 @@
 [
   {
+    "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+    "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-06T21:42:49+00:00",
+    "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+    "category": "AI 工具"
+  },
+  {
+    "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+    "summary": "This was probably inevitable.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-06T21:03:40+00:00",
+    "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+    "category": "其他"
+  },
+  {
+    "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+    "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-06T20:29:22+00:00",
+    "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+    "category": "AI 工具"
+  },
+  {
     "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
     "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
     "source": "TechCrunch AI",
@@ -454,29 +478,5 @@
     "date": "2026-12-01T15:00:00+00:00",
     "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
     "category": "其他"
-  },
-  {
-    "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
-    "summary": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-01T14:00:00+00:00",
-    "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
-    "category": "AI 工具"
-  },
-  {
-    "title": "The Download: AI’s impacts on cryptography and medicine",
-    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After da",
-    "source": "MIT Technology Review",
-    "date": "2026-12-01T13:10:00+00:00",
-    "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
-    "category": "其他"
-  },
-  {
-    "title": "Securing the enterprise with AI detection and response",
-    "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the result",
-    "source": "MIT Technology Review",
-    "date": "2026-12-01T13:00:00+00:00",
-    "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-    "category": "AI 工具"
   }
 ]
