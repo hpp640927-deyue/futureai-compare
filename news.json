@@ -1,5 +1,93 @@
 [
   {
+    "title": "Instinct and DoorDash team up for agent-led deliveries",
+    "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-07T23:21:34+00:00",
+    "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+    "category": "其他"
+  },
+  {
+    "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+    "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-07T21:23:35+00:00",
+    "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+    "category": "模型更新"
+  },
+  {
+    "title": "Suno wants to redefine what counts as AI-generated music with new label",
+    "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-07T20:00:00+00:00",
+    "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+    "category": "其他"
+  },
+  {
+    "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets be",
+    "source": "MIT Technology Review",
+    "date": "2026-12-07T18:28:21+00:00",
+    "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+    "category": "AI 工具"
+  },
+  {
+    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+    "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+    "source": "Google AI Blog",
+    "date": "2026-12-07T18:00:00+00:00",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+    "category": "其他"
+  },
+  {
+    "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+    "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-07T15:47:33+00:00",
+    "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+    "category": "模型更新"
+  },
+  {
+    "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+    "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-07T14:09:15+00:00",
+    "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+    "category": "其他"
+  },
+  {
+    "title": "Cohere updates its open source transcription model, launches a nano version",
+    "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-07T14:00:00+00:00",
+    "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+    "category": "模型更新"
+  },
+  {
+    "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heave",
+    "source": "MIT Technology Review",
+    "date": "2026-12-07T13:10:00+00:00",
+    "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+    "category": "模型更新"
+  },
+  {
+    "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+    "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-07T13:00:00+00:00",
+    "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+    "category": "其他"
+  },
+  {
+    "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+    "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he to",
+    "source": "MIT Technology Review",
+    "date": "2026-12-07T11:21:08+00:00",
+    "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+    "category": "模型更新"
+  },
+  {
     "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
     "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
     "source": "TechCrunch AI",
@@ -8,7 +96,7 @@
     "category": "AI 工具"
   },
   {
-    "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+    "title": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
     "summary": "This was probably inevitable.",
     "source": "TechCrunch AI",
     "date": "2026-12-06T21:03:40+00:00",
@@ -25,7 +113,7 @@
   },
   {
     "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-    "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+    "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI-detection tool as “infallible.”",
     "source": "TechCrunch AI",
     "date": "2026-12-06T16:32:36+00:00",
     "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
@@ -390,93 +478,5 @@
     "date": "2026-12-01T23:25:16+00:00",
     "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
     "category": "模型更新"
-  },
-  {
-    "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-    "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-01T21:31:12+00:00",
-    "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-    "category": "其他"
-  },
-  {
-    "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-    "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-01T21:21:29+00:00",
-    "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-    "category": "產業趨勢"
-  },
-  {
-    "title": "There’s a lot of open-source robotics data all of a sudden",
-    "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-01T20:50:04+00:00",
-    "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-    "category": "其他"
-  },
-  {
-    "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
-    "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-01T20:16:23+00:00",
-    "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
-    "category": "產業趨勢"
-  },
-  {
-    "title": "Meta’s Muse Charm is officially on sale",
-    "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-01T20:11:18+00:00",
-    "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
-    "category": "產業趨勢"
-  },
-  {
-    "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-    "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-01T18:59:25+00:00",
-    "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-    "category": "模型更新"
-  },
-  {
-    "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-    "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-01T17:45:00+00:00",
-    "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-    "category": "模型更新"
-  },
-  {
-    "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
-    "summary": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-01T17:15:52+00:00",
-    "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
-    "category": "其他"
-  },
-  {
-    "title": "Google expands its tools for publishers as search traffic dries up",
-    "summary": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-01T16:01:24+00:00",
-    "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
-    "category": "AI 工具"
-  },
-  {
-    "title": "Huang defends China chip strategy, denies national security violations",
-    "summary": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security ",
-    "source": "TechCrunch AI",
-    "date": "2026-12-01T15:10:22+00:00",
-    "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
-    "category": "其他"
-  },
-  {
-    "title": "Building the next cognitive network",
-    "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and da",
-    "source": "MIT Technology Review",
-    "date": "2026-12-01T15:00:00+00:00",
-    "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-    "category": "其他"
   }
 ]
