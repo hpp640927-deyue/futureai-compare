@@ -1,5 +1,181 @@
 [
   {
+    "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+    "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-10T02:00:00+00:00",
+    "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+    "category": "產業趨勢"
+  },
+  {
+    "title": "Nvidia just issued a slew of new warnings about problems with its business",
+    "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-10T00:38:14+00:00",
+    "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+    "category": "其他"
+  },
+  {
+    "title": "Try your Google AI Ultra plan in eligible coding agents",
+    "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+    "source": "Google AI Blog",
+    "date": "2026-12-09T22:30:00+00:00",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+    "category": "模型更新"
+  },
+  {
+    "title": "Former product chief at X launches trust infrastructure startup called Foil",
+    "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-09T22:26:39+00:00",
+    "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+    "category": "其他"
+  },
+  {
+    "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+    "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-09T22:19:32+00:00",
+    "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+    "category": "產業趨勢"
+  },
+  {
+    "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+    "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-09T21:48:56+00:00",
+    "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+    "category": "產業趨勢"
+  },
+  {
+    "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+    "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-09T21:17:22+00:00",
+    "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+    "category": "其他"
+  },
+  {
+    "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+    "summary": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-09T20:53:13+00:00",
+    "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+    "category": "其他"
+  },
+  {
+    "title": "AI’s Jevons paradox may be losing steam",
+    "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-09T20:04:30+00:00",
+    "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+    "category": "其他"
+  },
+  {
+    "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+    "summary": "Anthropic is also releasing a curated page of public artifacts.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-09T19:00:00+00:00",
+    "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+    "category": "模型更新"
+  },
+  {
+    "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+    "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-09T17:50:19+00:00",
+    "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+    "category": "AI 工具"
+  },
+  {
+    "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+    "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-09T17:47:47+00:00",
+    "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+    "category": "模型更新"
+  },
+  {
+    "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+    "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-09T17:00:00+00:00",
+    "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+    "category": "AI 工具"
+  },
+  {
+    "title": "We’re co-designing an AI research assistant for policymakers.",
+    "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+    "source": "Google AI Blog",
+    "date": "2026-12-09T17:00:00+00:00",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+    "category": "AI 工具"
+  },
+  {
+    "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+    "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the ",
+    "source": "TechCrunch AI",
+    "date": "2026-12-09T16:30:00+00:00",
+    "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+    "category": "其他"
+  },
+  {
+    "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+    "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-09T15:25:26+00:00",
+    "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+    "category": "其他"
+  },
+  {
+    "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+    "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following mont",
+    "source": "MIT Technology Review",
+    "date": "2026-12-09T14:54:05+00:00",
+    "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+    "category": "其他"
+  },
+  {
+    "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+    "summary": "Google has launched its own breed of cute little AI helpers.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-09T14:30:00+00:00",
+    "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+    "category": "模型更新"
+  },
+  {
+    "title": "Fraud prevention as a catalyst for growth",
+    "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, howe",
+    "source": "MIT Technology Review",
+    "date": "2026-12-09T14:22:13+00:00",
+    "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+    "category": "AI 工具"
+  },
+  {
+    "title": "This tiny pink gadget from Amazon listened to my conversations for 4 days, and everyone else’s too",
+    "summary": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-09T14:00:00+00:00",
+    "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+    "category": "其他"
+  },
+  {
+    "title": "The Download: AI maps the world, and reverse game theory",
+    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The creator of Pokémon Go has built an AI model that mirrors the real world Nianti",
+    "source": "MIT Technology Review",
+    "date": "2026-12-09T13:10:00+00:00",
+    "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
+    "category": "模型更新"
+  },
+  {
+    "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+    "summary": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning m",
+    "source": "TechCrunch AI",
+    "date": "2026-12-09T12:00:00+00:00",
+    "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+    "category": "模型更新"
+  },
+  {
     "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
     "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
     "source": "TechCrunch AI",
@@ -64,14 +240,6 @@
     "category": "其他"
   },
   {
-    "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
-    "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-08T17:00:00+00:00",
-    "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
-    "category": "模型更新"
-  },
-  {
     "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
     "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
     "source": "Google AI Blog",
@@ -93,6 +261,14 @@
     "source": "MIT Technology Review",
     "date": "2026-12-08T17:00:00+00:00",
     "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+    "category": "模型更新"
+  },
+  {
+    "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+    "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-08T17:00:00+00:00",
+    "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
     "category": "模型更新"
   },
   {
@@ -302,181 +478,5 @@
     "date": "2026-12-05T20:22:40+00:00",
     "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
     "category": "模型更新"
-  },
-  {
-    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-    "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-05T18:51:03+00:00",
-    "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-    "category": "其他"
-  },
-  {
-    "title": "Jensen Huang does not recall",
-    "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-05T16:45:11+00:00",
-    "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-    "category": "其他"
-  },
-  {
-    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-    "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-    "source": "TechCrunch AI",
-    "date": "2026-12-05T01:29:08+00:00",
-    "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-    "category": "產業趨勢"
-  },
-  {
-    "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-    "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-05T00:14:47+00:00",
-    "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-    "category": "模型更新"
-  },
-  {
-    "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-    "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-04T22:07:35+00:00",
-    "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-    "category": "其他"
-  },
-  {
-    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-    "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-04T21:02:42+00:00",
-    "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-    "category": "模型更新"
-  },
-  {
-    "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-    "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-04T18:52:15+00:00",
-    "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-    "category": "其他"
-  },
-  {
-    "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
-    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international r",
-    "source": "MIT Technology Review",
-    "date": "2026-12-04T13:10:00+00:00",
-    "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
-    "category": "產業趨勢"
-  },
-  {
-    "title": "The biggest obstacle to runaway AI is paying for compute",
-    "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-04T13:00:00+00:00",
-    "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-    "category": "其他"
-  },
-  {
-    "title": "Here’s how AI is hijacking the drug industry from the inside",
-    "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in ",
-    "source": "MIT Technology Review",
-    "date": "2026-12-04T10:00:00+00:00",
-    "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
-    "category": "產業趨勢"
-  },
-  {
-    "title": "Air-breathing engines are in a race for the lowest Earth orbits",
-    "summary": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for ",
-    "source": "MIT Technology Review",
-    "date": "2026-12-04T10:00:00+00:00",
-    "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
-    "category": "其他"
-  },
-  {
-    "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-    "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-04T00:35:52+00:00",
-    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-    "category": "其他"
-  },
-  {
-    "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-    "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-04T00:14:12+00:00",
-    "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-    "category": "其他"
-  },
-  {
-    "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-    "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-03T22:22:38+00:00",
-    "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-    "category": "其他"
-  },
-  {
-    "title": "The most important indicator in AI hasn’t turned red yet",
-    "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-03T19:59:55+00:00",
-    "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-    "category": "產業趨勢"
-  },
-  {
-    "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-    "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-03T19:52:11+00:00",
-    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-    "category": "其他"
-  },
-  {
-    "title": "Introducing mid-conversation instructions in the Gemini API",
-    "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
-    "source": "Google AI Blog",
-    "date": "2026-12-03T18:00:00+00:00",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-    "category": "模型更新"
-  },
-  {
-    "title": "‘The board did not ask me to leave,’ Jensen Huang says",
-    "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-03T17:36:34+00:00",
-    "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-    "category": "產業趨勢"
-  },
-  {
-    "title": "The latest AI news we announced in November 2026",
-    "summary": "Here are Google’s latest AI updates from November 2026",
-    "source": "Google AI Blog",
-    "date": "2026-12-03T17:00:00+00:00",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-    "category": "其他"
-  },
-  {
-    "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-    "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huan",
-    "source": "TechCrunch AI",
-    "date": "2026-12-03T16:40:08+00:00",
-    "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-    "category": "產業趨勢"
-  },
-  {
-    "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-    "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-03T16:27:49+00:00",
-    "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-    "category": "其他"
-  },
-  {
-    "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-    "summary": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal",
-    "source": "TechCrunch AI",
-    "date": "2026-12-03T15:48:02+00:00",
-    "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
-    "category": "其他"
   }
 ]
