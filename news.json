@@ -1,5 +1,29 @@
 [
   {
+    "title": "Google may have paused its work with data labeling startup Mercor",
+    "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-12T20:50:56+00:00",
+    "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+    "category": "其他"
+  },
+  {
+    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+    "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-12T18:00:00+00:00",
+    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+    "category": "模型更新"
+  },
+  {
+    "title": "OpenAI reportedly sees major revenue slowdown",
+    "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-12T17:27:55+00:00",
+    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+    "category": "模型更新"
+  },
+  {
     "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
     "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
     "source": "TechCrunch AI",
@@ -453,30 +477,6 @@
     "source": "Google AI Blog",
     "date": "2026-12-08T17:00:00+00:00",
     "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-    "category": "模型更新"
-  },
-  {
-    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-    "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-    "source": "Google AI Blog",
-    "date": "2026-12-08T17:00:00+00:00",
-    "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-    "category": "模型更新"
-  },
-  {
-    "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-    "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hu",
-    "source": "MIT Technology Review",
-    "date": "2026-12-08T17:00:00+00:00",
-    "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-    "category": "模型更新"
-  },
-  {
-    "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
-    "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-08T17:00:00+00:00",
-    "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
     "category": "模型更新"
   }
 ]
