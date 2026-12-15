@@ -1,5 +1,85 @@
 [
   {
+    "title": "AI taught robots to think. Now they need to learn to move.",
+    "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will wa",
+    "source": "MIT Technology Review",
+    "date": "2026-12-15T08:24:23+00:00",
+    "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+    "category": "其他"
+  },
+  {
+    "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+    "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-15T00:46:47+00:00",
+    "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+    "category": "其他"
+  },
+  {
+    "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+    "summary": "Perplexity's pivot to enterprise AI is working.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-14T20:41:52+00:00",
+    "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+    "category": "其他"
+  },
+  {
+    "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+    "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-14T19:38:11+00:00",
+    "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+    "category": "模型更新"
+  },
+  {
+    "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+    "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-14T19:32:28+00:00",
+    "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+    "category": "AI 工具"
+  },
+  {
+    "title": "The AI clone economy",
+    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-ret",
+    "source": "MIT Technology Review",
+    "date": "2026-12-14T18:07:49+00:00",
+    "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+    "category": "AI 工具"
+  },
+  {
+    "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+    "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-14T17:00:00+00:00",
+    "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+    "category": "產業趨勢"
+  },
+  {
+    "title": "Google’s new Gemini agent takes on Muse and Instinct",
+    "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-14T17:00:00+00:00",
+    "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+    "category": "模型更新"
+  },
+  {
+    "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
+    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug compa",
+    "source": "MIT Technology Review",
+    "date": "2026-12-14T13:10:00+00:00",
+    "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
+    "category": "其他"
+  },
+  {
+    "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+    "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: ",
+    "source": "MIT Technology Review",
+    "date": "2026-12-14T10:00:00+00:00",
+    "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+    "category": "AI 工具"
+  },
+  {
     "title": "In 2027, Apple could launch smart glasses and so many iPhones",
     "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
     "source": "TechCrunch AI",
@@ -14,6 +94,14 @@
     "date": "2026-12-13T19:33:17+00:00",
     "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
     "category": "模型更新"
+  },
+  {
+    "title": "There’s more to the AI Viking slop that’s circulating on the internet",
+    "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-13T16:00:00+00:00",
+    "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
+    "category": "其他"
   },
   {
     "title": "There’s more to the AI viking slop that’s circulating the internet",
@@ -32,7 +120,7 @@
     "category": "AI 工具"
   },
   {
-    "title": "Google may have paused its work with data labeling startup Mercor",
+    "title": "Google may have paused its work with data-labeling startup Mercor",
     "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
     "source": "TechCrunch AI",
     "date": "2026-12-12T20:50:56+00:00",
@@ -200,20 +288,20 @@
     "category": "AI 工具"
   },
   {
-    "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-    "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-10T16:00:00+00:00",
-    "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-    "category": "AI 工具"
-  },
-  {
     "title": "Our work with the Farm Bureau to support U.S. farmers",
     "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
     "source": "Google AI Blog",
     "date": "2026-12-10T16:00:00+00:00",
     "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
     "category": "其他"
+  },
+  {
+    "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+    "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-10T16:00:00+00:00",
+    "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+    "category": "AI 工具"
   },
   {
     "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
@@ -390,93 +478,5 @@
     "date": "2026-12-09T15:25:26+00:00",
     "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
     "category": "其他"
-  },
-  {
-    "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-    "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following mont",
-    "source": "MIT Technology Review",
-    "date": "2026-12-09T14:54:05+00:00",
-    "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-    "category": "其他"
-  },
-  {
-    "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-    "summary": "Google has launched its own breed of cute little AI helpers.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-09T14:30:00+00:00",
-    "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-    "category": "模型更新"
-  },
-  {
-    "title": "Fraud prevention as a catalyst for growth",
-    "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, howe",
-    "source": "MIT Technology Review",
-    "date": "2026-12-09T14:22:13+00:00",
-    "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
-    "category": "AI 工具"
-  },
-  {
-    "title": "This tiny pink gadget from Amazon listened to my conversations for 4 days, and everyone else’s too",
-    "summary": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-09T14:00:00+00:00",
-    "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
-    "category": "其他"
-  },
-  {
-    "title": "The Download: AI maps the world, and reverse game theory",
-    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The creator of Pokémon Go has built an AI model that mirrors the real world Nianti",
-    "source": "MIT Technology Review",
-    "date": "2026-12-09T13:10:00+00:00",
-    "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
-    "category": "模型更新"
-  },
-  {
-    "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
-    "summary": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning m",
-    "source": "TechCrunch AI",
-    "date": "2026-12-09T12:00:00+00:00",
-    "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
-    "category": "模型更新"
-  },
-  {
-    "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-    "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-08T23:54:44+00:00",
-    "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
-    "category": "其他"
-  },
-  {
-    "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
-    "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building ",
-    "source": "TechCrunch AI",
-    "date": "2026-12-08T23:06:51+00:00",
-    "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-    "category": "產業趨勢"
-  },
-  {
-    "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-    "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing ",
-    "source": "TechCrunch AI",
-    "date": "2026-12-08T20:32:13+00:00",
-    "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-    "category": "產業趨勢"
-  },
-  {
-    "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
-    "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-08T20:08:46+00:00",
-    "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
-    "category": "其他"
-  },
-  {
-    "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-    "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-08T19:45:07+00:00",
-    "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-    "category": "模型更新"
   }
 ]
