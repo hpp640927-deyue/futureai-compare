@@ -1,7 +1,127 @@
 [
   {
+    "title": "State AGs say they don’t need new laws to rein in frontier AI",
+    "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-16T20:48:54+00:00",
+    "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+    "category": "其他"
+  },
+  {
+    "title": "The unfolding Jensen Huang scandal: a timeline",
+    "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-16T20:40:00+00:00",
+    "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+    "category": "其他"
+  },
+  {
+    "title": "Muse arrives on Meta AI glasses in the US",
+    "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-16T20:38:07+00:00",
+    "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+    "category": "AI 工具"
+  },
+  {
+    "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+    "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-16T19:13:34+00:00",
+    "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+    "category": "AI 工具"
+  },
+  {
+    "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+    "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-16T18:00:00+00:00",
+    "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+    "category": "其他"
+  },
+  {
+    "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+    "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-16T17:39:53+00:00",
+    "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+    "category": "其他"
+  },
+  {
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+    "source": "Google AI Blog",
+    "date": "2026-12-16T16:00:00+00:00",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "category": "模型更新"
+  },
+  {
+    "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+    "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-16T15:54:58+00:00",
+    "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+    "category": "AI 工具"
+  },
+  {
+    "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+    "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-16T15:34:04+00:00",
+    "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+    "category": "其他"
+  },
+  {
+    "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet. The data confirms it. The internet has never be",
+    "source": "MIT Technology Review",
+    "date": "2026-12-16T14:10:00+00:00",
+    "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+    "category": "其他"
+  },
+  {
+    "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+    "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-16T14:00:00+00:00",
+    "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+    "category": "AI 工具"
+  },
+  {
+    "title": "Bots have taken over the internet. The data confirms it",
+    "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pu",
+    "source": "MIT Technology Review",
+    "date": "2026-12-16T14:00:00+00:00",
+    "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+    "category": "其他"
+  },
+  {
+    "title": "Modernizing enterprise infrastructure for AI",
+    "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that s",
+    "source": "MIT Technology Review",
+    "date": "2026-12-16T13:30:00+00:00",
+    "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+    "category": "AI 工具"
+  },
+  {
+    "title": "Making data security an advantage in the AI era",
+    "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming p",
+    "source": "MIT Technology Review",
+    "date": "2026-12-16T13:00:00+00:00",
+    "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+    "category": "模型更新"
+  },
+  {
+    "title": "Introducing AI @ Work",
+    "summary": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology",
+    "source": "MIT Technology Review",
+    "date": "2026-12-16T10:00:00+00:00",
+    "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+    "category": "其他"
+  },
+  {
     "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-    "summary": "Muse app will be available only on iOS in India at launch",
+    "summary": "The Muse app will be available only on iOS in India at launch.",
     "source": "TechCrunch AI",
     "date": "2026-12-16T03:42:00+00:00",
     "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
@@ -357,126 +477,6 @@
     "source": "TechCrunch AI",
     "date": "2026-12-11T07:41:20+00:00",
     "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-    "category": "AI 工具"
-  },
-  {
-    "title": "Nvidia’s stock gives back its Huang bump entirely",
-    "summary": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-11T00:55:42+00:00",
-    "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-    "category": "其他"
-  },
-  {
-    "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-    "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-10T21:20:03+00:00",
-    "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-    "category": "其他"
-  },
-  {
-    "title": "Google engineer resigns over ‘reckless pace of AI development’",
-    "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
-    "source": "TechCrunch AI",
-    "date": "2026-12-10T21:14:59+00:00",
-    "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-    "category": "其他"
-  },
-  {
-    "title": "Gemini in Chrome can now automatically apply saved AI skills",
-    "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-10T18:49:39+00:00",
-    "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-    "category": "模型更新"
-  },
-  {
-    "title": "New updates to SynthID Detector",
-    "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
-    "source": "Google AI Blog",
-    "date": "2026-12-10T17:00:00+00:00",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-    "category": "其他"
-  },
-  {
-    "title": "Playground is expanding to more countries and languages around the world.",
-    "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
-    "source": "Google AI Blog",
-    "date": "2026-12-10T17:00:00+00:00",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-    "category": "其他"
-  },
-  {
-    "title": "Search Live adds new visual responses for your voice conversations.",
-    "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
-    "source": "Google AI Blog",
-    "date": "2026-12-10T17:00:00+00:00",
-    "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-    "category": "其他"
-  },
-  {
-    "title": "Instinct brings its AI agent to Google Messages with RCS support",
-    "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-10T16:39:55+00:00",
-    "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-    "category": "AI 工具"
-  },
-  {
-    "title": "Our work with the Farm Bureau to support U.S. farmers",
-    "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
-    "source": "Google AI Blog",
-    "date": "2026-12-10T16:00:00+00:00",
-    "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-    "category": "其他"
-  },
-  {
-    "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-    "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-10T16:00:00+00:00",
-    "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-    "category": "AI 工具"
-  },
-  {
-    "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-    "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-10T15:20:13+00:00",
-    "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-    "category": "AI 工具"
-  },
-  {
-    "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-    "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-10T14:58:02+00:00",
-    "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-    "category": "AI 工具"
-  },
-  {
-    "title": "The Download: An AI doomsday forecast and the end of gas stations",
-    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2",
-    "source": "MIT Technology Review",
-    "date": "2026-12-10T13:10:00+00:00",
-    "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
-    "category": "其他"
-  },
-  {
-    "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-    "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-10T13:00:00+00:00",
-    "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-    "category": "AI 工具"
-  },
-  {
-    "title": "The EV transition is coming. What happens to gas stations?",
-    "summary": "Imagine a future where most drivers have switched to EVs and there are just a handful of gas-powered stragglers driving around your city. Those holdouts will still need to fuel up, but they certainly won’t need all the g",
-    "source": "MIT Technology Review",
-    "date": "2026-12-10T11:00:00+00:00",
-    "url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
     "category": "AI 工具"
   }
 ]
