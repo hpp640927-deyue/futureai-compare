@@ -1,7 +1,39 @@
 [
   {
+    "title": "How Higgsfield built a fast-growing business around AI video",
+    "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-17T04:53:24+00:00",
+    "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+    "category": "其他"
+  },
+  {
+    "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+    "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-17T01:09:22+00:00",
+    "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+    "category": "AI 工具"
+  },
+  {
+    "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+    "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own",
+    "source": "TechCrunch AI",
+    "date": "2026-12-17T00:21:58+00:00",
+    "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+    "category": "模型更新"
+  },
+  {
+    "title": "Google launches Titanium, its first dedicated frontier cyber model",
+    "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-16T22:01:11+00:00",
+    "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+    "category": "模型更新"
+  },
+  {
     "title": "State AGs say they don’t need new laws to rein in frontier AI",
-    "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+    "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
     "source": "TechCrunch AI",
     "date": "2026-12-16T20:48:54+00:00",
     "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
@@ -208,19 +240,19 @@
     "category": "其他"
   },
   {
-    "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-    "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-15T14:00:00+00:00",
-    "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-    "category": "AI 工具"
-  },
-  {
     "title": "3 things we learned from 60 million AI interactions",
     "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
     "source": "Google AI Blog",
     "date": "2026-12-15T14:00:00+00:00",
     "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+    "category": "AI 工具"
+  },
+  {
+    "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+    "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-15T14:00:00+00:00",
+    "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
     "category": "AI 工具"
   },
   {
@@ -446,37 +478,5 @@
     "date": "2026-12-11T15:59:27+00:00",
     "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
     "category": "其他"
-  },
-  {
-    "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
-    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelli",
-    "source": "MIT Technology Review",
-    "date": "2026-12-11T13:10:00+00:00",
-    "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
-    "category": "其他"
-  },
-  {
-    "title": "Four not-quite-breakthroughs that will shape 2027",
-    "summary": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It’s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are really worth your a",
-    "source": "MIT Technology Review",
-    "date": "2026-12-11T10:00:00+00:00",
-    "url": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
-    "category": "其他"
-  },
-  {
-    "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
-    "summary": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the ",
-    "source": "MIT Technology Review",
-    "date": "2026-12-11T10:00:00+00:00",
-    "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
-    "category": "AI 工具"
-  },
-  {
-    "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-    "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-11T07:41:20+00:00",
-    "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-    "category": "AI 工具"
   }
 ]
