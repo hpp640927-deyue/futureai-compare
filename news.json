@@ -1,7 +1,39 @@
 [
   {
-    "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-    "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+    "title": "OpenAI adds live video chat to ChatGPT",
+    "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-18T16:00:00+00:00",
+    "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+    "category": "模型更新"
+  },
+  {
+    "title": "The Download: Changing Hollywood’s longevity narrative",
+    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. P",
+    "source": "MIT Technology Review",
+    "date": "2026-12-18T13:10:00+00:00",
+    "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+    "category": "其他"
+  },
+  {
+    "title": "Why people aren’t always onboard with longevity research",
+    "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you",
+    "source": "MIT Technology Review",
+    "date": "2026-12-18T10:00:00+00:00",
+    "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
+    "category": "其他"
+  },
+  {
+    "title": "The shocking methane math of the data center boom",
+    "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data c",
+    "source": "MIT Technology Review",
+    "date": "2026-12-18T10:00:00+00:00",
+    "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+    "category": "其他"
+  },
+  {
+    "title": "Thinking Machines launches its real-time AI model in limited preview",
+    "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
     "source": "TechCrunch AI",
     "date": "2026-12-18T01:32:25+00:00",
     "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
@@ -104,7 +136,7 @@
     "category": "其他"
   },
   {
-    "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+    "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
     "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
     "source": "TechCrunch AI",
     "date": "2026-12-17T17:00:00+00:00",
@@ -446,37 +478,5 @@
     "date": "2026-12-15T12:41:58+00:00",
     "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
     "category": "AI 工具"
-  },
-  {
-    "title": "Claude now lets you create widgets on iOS and Android",
-    "summary": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-15T12:24:20+00:00",
-    "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-    "category": "模型更新"
-  },
-  {
-    "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-    "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-15T12:00:00+00:00",
-    "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
-    "category": "其他"
-  },
-  {
-    "title": "AI taught robots to think. Now they need to learn to move.",
-    "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will wa",
-    "source": "MIT Technology Review",
-    "date": "2026-12-15T08:24:23+00:00",
-    "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-    "category": "其他"
-  },
-  {
-    "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-    "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-15T00:46:47+00:00",
-    "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-    "category": "其他"
   }
 ]
