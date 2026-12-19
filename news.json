@@ -1,11 +1,43 @@
 [
   {
+    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+    "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-18T23:43:27+00:00",
+    "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+    "category": "其他"
+  },
+  {
+    "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+    "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-18T22:19:44+00:00",
+    "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+    "category": "其他"
+  },
+  {
+    "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+    "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-18T20:48:26+00:00",
+    "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+    "category": "模型更新"
+  },
+  {
     "title": "OpenAI adds live video chat to ChatGPT",
     "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
     "source": "TechCrunch AI",
     "date": "2026-12-18T16:00:00+00:00",
     "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
     "category": "模型更新"
+  },
+  {
+    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+    "source": "Google AI Blog",
+    "date": "2026-12-18T16:00:00+00:00",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+    "category": "其他"
   },
   {
     "title": "The Download: Changing Hollywood’s longevity narrative",
@@ -16,7 +48,7 @@
     "category": "其他"
   },
   {
-    "title": "Why people aren’t always onboard with longevity research",
+    "title": "Why people aren’t always on board with longevity research",
     "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you",
     "source": "MIT Technology Review",
     "date": "2026-12-18T10:00:00+00:00",
@@ -49,7 +81,7 @@
   },
   {
     "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-    "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+    "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
     "source": "TechCrunch AI",
     "date": "2026-12-17T22:16:36+00:00",
     "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
@@ -65,7 +97,7 @@
   },
   {
     "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-    "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+    "summary": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
     "source": "TechCrunch AI",
     "date": "2026-12-17T20:52:29+00:00",
     "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
@@ -73,15 +105,15 @@
   },
   {
     "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-    "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+    "summary": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
     "source": "TechCrunch AI",
     "date": "2026-12-17T19:55:41+00:00",
     "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
     "category": "其他"
   },
   {
-    "title": "Small pipes could be a big business—if Autofac can automate it",
-    "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty o",
+    "title": "Small pipes could be a big business — if Autofac can automate it",
+    "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty ",
     "source": "TechCrunch AI",
     "date": "2026-12-17T19:30:32+00:00",
     "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
@@ -96,7 +128,7 @@
     "category": "其他"
   },
   {
-    "title": "Mistral takes aim at China’s open AI dominance with two new models",
+    "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
     "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
     "source": "TechCrunch AI",
     "date": "2026-12-17T18:29:37+00:00",
@@ -121,7 +153,7 @@
   },
   {
     "title": "Claude will now let you trigger tasks and write emails by voice",
-    "summary": "Claude can also now live translate a conversation with another person",
+    "summary": "Claude can also now live translate a conversation with another person.",
     "source": "TechCrunch AI",
     "date": "2026-12-17T18:00:08+00:00",
     "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
@@ -446,37 +478,5 @@
     "date": "2026-12-15T15:00:00+00:00",
     "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
     "category": "其他"
-  },
-  {
-    "title": "3 things we learned from 60 million AI interactions",
-    "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
-    "source": "Google AI Blog",
-    "date": "2026-12-15T14:00:00+00:00",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-    "category": "AI 工具"
-  },
-  {
-    "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-    "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-15T14:00:00+00:00",
-    "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-    "category": "AI 工具"
-  },
-  {
-    "title": "The Download: Teaching robots to move and the AI clone economy",
-    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, direct",
-    "source": "MIT Technology Review",
-    "date": "2026-12-15T13:10:00+00:00",
-    "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
-    "category": "其他"
-  },
-  {
-    "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-    "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-15T12:41:58+00:00",
-    "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-    "category": "AI 工具"
   }
 ]
