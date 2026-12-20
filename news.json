@@ -1,5 +1,21 @@
 [
   {
+    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+    "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+    "source": "TechCrunch AI",
+    "date": "2026-12-19T20:43:28+00:00",
+    "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+    "category": "AI 工具"
+  },
+  {
+    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+    "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+    "source": "TechCrunch AI",
+    "date": "2026-12-19T20:05:57+00:00",
+    "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+    "category": "AI 工具"
+  },
+  {
     "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
     "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
     "source": "TechCrunch AI",
@@ -462,21 +478,5 @@
     "date": "2026-12-15T17:30:00+00:00",
     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
     "category": "模型更新"
-  },
-  {
-    "title": "Nvidia reportedly pauses AI chip shipments to China",
-    "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-15T15:11:14+00:00",
-    "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-    "category": "其他"
-  },
-  {
-    "title": "How scientists really use AI, according to new data",
-    "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
-    "source": "Google AI Blog",
-    "date": "2026-12-15T15:00:00+00:00",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-    "category": "其他"
   }
 ]
