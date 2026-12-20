@@ -1,5 +1,13 @@
 [
   {
+    "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+    "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-20T16:10:00+00:00",
+    "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+    "category": "其他"
+  },
+  {
     "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
     "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
     "source": "TechCrunch AI",
@@ -470,13 +478,5 @@
     "date": "2026-12-15T18:00:00+00:00",
     "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
     "category": "其他"
-  },
-  {
-    "title": "How Gemini 4 is helping scientists accelerate their research",
-    "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
-    "source": "Google AI Blog",
-    "date": "2026-12-15T17:30:00+00:00",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-    "category": "模型更新"
   }
 ]
