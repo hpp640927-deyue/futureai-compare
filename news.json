@@ -1,5 +1,37 @@
 [
   {
+    "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+    "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-21T01:00:00+00:00",
+    "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+    "category": "AI 工具"
+  },
+  {
+    "title": "‘Dune’ director says ‘there’s no AI in the film’",
+    "summary": "\"If it replaces human creativity, then there's a problem.\"",
+    "source": "TechCrunch AI",
+    "date": "2026-12-20T21:48:42+00:00",
+    "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+    "category": "其他"
+  },
+  {
+    "title": "US Senate passes new chip export controls",
+    "summary": "The House could take up the bill on Monday.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-20T21:05:06+00:00",
+    "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+    "category": "其他"
+  },
+  {
+    "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+    "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-20T17:26:34+00:00",
+    "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+    "category": "產業趨勢"
+  },
+  {
     "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
     "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
     "source": "TechCrunch AI",
@@ -192,14 +224,6 @@
     "category": "其他"
   },
   {
-    "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
-    "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-17T17:00:00+00:00",
-    "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-    "category": "其他"
-  },
-  {
     "title": "Introducing EmbeddingGemma for Biomedicine",
     "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
     "source": "Google AI Blog",
@@ -214,6 +238,14 @@
     "date": "2026-12-17T17:00:00+00:00",
     "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
     "category": "AI 工具"
+  },
+  {
+    "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
+    "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-17T17:00:00+00:00",
+    "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+    "category": "其他"
   },
   {
     "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
@@ -446,37 +478,5 @@
     "date": "2026-12-15T21:34:10+00:00",
     "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
     "category": "模型更新"
-  },
-  {
-    "title": "A new kind of cyberattack is targeting coding agents",
-    "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-15T20:49:47+00:00",
-    "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-    "category": "其他"
-  },
-  {
-    "title": "Will a cuter robot get physical AI into homes faster?",
-    "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-15T20:28:45+00:00",
-    "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-    "category": "其他"
-  },
-  {
-    "title": "AI agents are running into a busywork problem",
-    "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-15T19:48:51+00:00",
-    "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-    "category": "其他"
-  },
-  {
-    "title": "A more helpful creative agent in Google Flow",
-    "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
-    "source": "Google AI Blog",
-    "date": "2026-12-15T18:00:00+00:00",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-    "category": "其他"
   }
 ]
