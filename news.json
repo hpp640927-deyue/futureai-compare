@@ -1,5 +1,109 @@
 [
   {
+    "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+    "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-21T20:14:47+00:00",
+    "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+    "category": "產業趨勢"
+  },
+  {
+    "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+    "summary": "Pricing will remain the same for both models.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-21T19:30:00+00:00",
+    "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+    "category": "模型更新"
+  },
+  {
+    "title": "Why biologists sense an AI reckoning ahead",
+    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hy",
+    "source": "MIT Technology Review",
+    "date": "2026-12-21T19:26:41+00:00",
+    "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+    "category": "AI 工具"
+  },
+  {
+    "title": "Another AI employee leaves Google over frontier pacing concerns",
+    "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming ",
+    "source": "TechCrunch AI",
+    "date": "2026-12-21T18:13:37+00:00",
+    "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+    "category": "其他"
+  },
+  {
+    "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+    "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-21T18:05:35+00:00",
+    "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+    "category": "模型更新"
+  },
+  {
+    "title": "Proton takes on Google Translate with a privacy-focused translation service",
+    "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-21T17:42:29+00:00",
+    "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+    "category": "模型更新"
+  },
+  {
+    "title": "Earendil releases Pi Roam, an open source agentic operating system",
+    "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-21T17:00:00+00:00",
+    "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+    "category": "其他"
+  },
+  {
+    "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+    "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonom",
+    "source": "TechCrunch AI",
+    "date": "2026-12-21T16:42:11+00:00",
+    "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+    "category": "模型更新"
+  },
+  {
+    "title": "Google’s 70 most helpful tips and prompts of 2026",
+    "summary": "Here are Google’s 70 most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+    "source": "Google AI Blog",
+    "date": "2026-12-21T16:00:00+00:00",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+    "category": "模型更新"
+  },
+  {
+    "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+    "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-21T14:52:36+00:00",
+    "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+    "category": "其他"
+  },
+  {
+    "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+    "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-21T14:34:10+00:00",
+    "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "category": "模型更新"
+  },
+  {
+    "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computi",
+    "source": "MIT Technology Review",
+    "date": "2026-12-21T13:10:00+00:00",
+    "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
+    "category": "其他"
+  },
+  {
+    "title": "The six worst technologies of 2026",
+    "summary": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the st",
+    "source": "MIT Technology Review",
+    "date": "2026-12-21T10:00:00+00:00",
+    "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
+    "category": "其他"
+  },
+  {
     "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
     "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
     "source": "TechCrunch AI",
@@ -374,109 +478,5 @@
     "date": "2026-12-16T17:39:53+00:00",
     "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
     "category": "其他"
-  },
-  {
-    "title": "Advancing frontier cyber defense with Gemini Titanium",
-    "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
-    "source": "Google AI Blog",
-    "date": "2026-12-16T16:00:00+00:00",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-    "category": "模型更新"
-  },
-  {
-    "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-    "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-16T15:54:58+00:00",
-    "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-    "category": "AI 工具"
-  },
-  {
-    "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-    "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-16T15:34:04+00:00",
-    "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
-    "category": "其他"
-  },
-  {
-    "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
-    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet. The data confirms it. The internet has never be",
-    "source": "MIT Technology Review",
-    "date": "2026-12-16T14:10:00+00:00",
-    "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
-    "category": "其他"
-  },
-  {
-    "title": "Bots have taken over the internet. The data confirms it",
-    "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pu",
-    "source": "MIT Technology Review",
-    "date": "2026-12-16T14:00:00+00:00",
-    "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-    "category": "其他"
-  },
-  {
-    "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-    "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-16T14:00:00+00:00",
-    "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-    "category": "AI 工具"
-  },
-  {
-    "title": "Modernizing enterprise infrastructure for AI",
-    "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that s",
-    "source": "MIT Technology Review",
-    "date": "2026-12-16T13:30:00+00:00",
-    "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-    "category": "AI 工具"
-  },
-  {
-    "title": "Making data security an advantage in the AI era",
-    "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming p",
-    "source": "MIT Technology Review",
-    "date": "2026-12-16T13:00:00+00:00",
-    "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-    "category": "模型更新"
-  },
-  {
-    "title": "Introducing AI @ Work",
-    "summary": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology",
-    "source": "MIT Technology Review",
-    "date": "2026-12-16T10:00:00+00:00",
-    "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
-    "category": "其他"
-  },
-  {
-    "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-    "summary": "The Muse app will be available only on iOS in India at launch.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-16T03:42:00+00:00",
-    "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-    "category": "AI 工具"
-  },
-  {
-    "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-    "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-15T23:48:41+00:00",
-    "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-    "category": "其他"
-  },
-  {
-    "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-    "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-15T23:35:00+00:00",
-    "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-    "category": "模型更新"
-  },
-  {
-    "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-    "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-15T21:34:10+00:00",
-    "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-    "category": "模型更新"
   }
 ]
