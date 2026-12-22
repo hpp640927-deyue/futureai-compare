@@ -1,5 +1,61 @@
 [
   {
+    "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+    "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-22T16:41:50+00:00",
+    "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+    "category": "其他"
+  },
+  {
+    "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+    "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-22T15:45:15+00:00",
+    "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+    "category": "其他"
+  },
+  {
+    "title": "Are we in the middle of the next crypto war?",
+    "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-22T15:00:00+00:00",
+    "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+    "category": "其他"
+  },
+  {
+    "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+    "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-22T13:33:18+00:00",
+    "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+    "category": "AI 工具"
+  },
+  {
+    "title": "The Download: The year’s worst tech and biology’s AI reckoning",
+    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of t",
+    "source": "MIT Technology Review",
+    "date": "2026-12-22T13:10:00+00:00",
+    "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+    "category": "其他"
+  },
+  {
+    "title": "AI in science: 5 existential questions, answered",
+    "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Ba",
+    "source": "MIT Technology Review",
+    "date": "2026-12-22T10:00:00+00:00",
+    "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+    "category": "其他"
+  },
+  {
+    "title": "MIT Technology Review’s most popular stories of 2026",
+    "summary": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusive virtual conversati",
+    "source": "MIT Technology Review",
+    "date": "2026-12-22T10:00:00+00:00",
+    "url": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
+    "category": "其他"
+  },
+  {
     "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
     "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
     "source": "TechCrunch AI",
@@ -422,61 +478,5 @@
     "date": "2026-12-17T04:53:24+00:00",
     "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
     "category": "其他"
-  },
-  {
-    "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-    "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-17T01:09:22+00:00",
-    "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-    "category": "AI 工具"
-  },
-  {
-    "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-    "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own",
-    "source": "TechCrunch AI",
-    "date": "2026-12-17T00:21:58+00:00",
-    "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-    "category": "模型更新"
-  },
-  {
-    "title": "Google launches Titanium, its first dedicated frontier cyber model",
-    "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-16T22:01:11+00:00",
-    "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-    "category": "模型更新"
-  },
-  {
-    "title": "State AGs say they don’t need new laws to rein in frontier AI",
-    "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-16T20:48:54+00:00",
-    "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-    "category": "其他"
-  },
-  {
-    "title": "The unfolding Jensen Huang scandal: a timeline",
-    "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-16T20:40:00+00:00",
-    "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-    "category": "其他"
-  },
-  {
-    "title": "Muse arrives on Meta AI glasses in the US",
-    "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-16T20:38:07+00:00",
-    "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-    "category": "AI 工具"
-  },
-  {
-    "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-    "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-16T19:13:34+00:00",
-    "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-    "category": "AI 工具"
   }
 ]
