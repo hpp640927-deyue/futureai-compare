@@ -1,5 +1,21 @@
 [
   {
+    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+    "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-21T21:55:48+00:00",
+    "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+    "category": "其他"
+  },
+  {
+    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+    "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-21T21:35:40+00:00",
+    "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+    "category": "模型更新"
+  },
+  {
     "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
     "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
     "source": "TechCrunch AI",
@@ -49,7 +65,7 @@
   },
   {
     "title": "Earendil releases Pi Roam, an open source agentic operating system",
-    "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+    "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
     "source": "TechCrunch AI",
     "date": "2026-12-21T17:00:00+00:00",
     "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
@@ -64,8 +80,8 @@
     "category": "模型更新"
   },
   {
-    "title": "Google’s 70 most helpful tips and prompts of 2026",
-    "summary": "Here are Google’s 70 most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+    "title": "70 of our most helpful tips and prompts of 2026",
+    "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
     "source": "Google AI Blog",
     "date": "2026-12-21T16:00:00+00:00",
     "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
@@ -184,20 +200,20 @@
     "category": "模型更新"
   },
   {
-    "title": "OpenAI adds live video chat to ChatGPT",
-    "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-18T16:00:00+00:00",
-    "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-    "category": "模型更新"
-  },
-  {
     "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
     "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
     "source": "Google AI Blog",
     "date": "2026-12-18T16:00:00+00:00",
     "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
     "category": "其他"
+  },
+  {
+    "title": "OpenAI adds live video chat to ChatGPT",
+    "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-18T16:00:00+00:00",
+    "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+    "category": "模型更新"
   },
   {
     "title": "The Download: Changing Hollywood’s longevity narrative",
@@ -462,21 +478,5 @@
     "date": "2026-12-16T19:13:34+00:00",
     "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
     "category": "AI 工具"
-  },
-  {
-    "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-    "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-16T18:00:00+00:00",
-    "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-    "category": "其他"
-  },
-  {
-    "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-    "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-16T17:39:53+00:00",
-    "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-    "category": "其他"
   }
 ]
