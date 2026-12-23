@@ -1,5 +1,53 @@
 [
   {
+    "title": "The problem with crop-based jet fuel",
+    "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes? That’s the promise of some sustainable aviation fuels, or SAFs, which can be made fro",
+    "source": "MIT Technology Review",
+    "date": "2026-12-23T17:00:00+00:00",
+    "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+    "category": "其他"
+  },
+  {
+    "title": "See the data behind our investigation of deaths at the border",
+    "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data",
+    "source": "MIT Technology Review",
+    "date": "2026-12-23T17:00:00+00:00",
+    "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+    "category": "其他"
+  },
+  {
+    "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+    "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had ",
+    "source": "MIT Technology Review",
+    "date": "2026-12-23T17:00:00+00:00",
+    "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+    "category": "其他"
+  },
+  {
+    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+    "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-23T16:43:29+00:00",
+    "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+    "category": "AI 工具"
+  },
+  {
+    "title": "The Download: Science’s existential AI crisis and the right to know",
+    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, l",
+    "source": "MIT Technology Review",
+    "date": "2026-12-23T13:10:00+00:00",
+    "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+    "category": "其他"
+  },
+  {
+    "title": "This astrophysicist’s techniques could reveal the very first stars",
+    "summary": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I ",
+    "source": "MIT Technology Review",
+    "date": "2026-12-23T10:00:00+00:00",
+    "url": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
+    "category": "其他"
+  },
+  {
     "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
     "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
     "source": "TechCrunch AI",
@@ -430,53 +478,5 @@
     "date": "2026-12-17T17:00:00+00:00",
     "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
     "category": "AI 工具"
-  },
-  {
-    "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
-    "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-17T17:00:00+00:00",
-    "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-    "category": "其他"
-  },
-  {
-    "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-    "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-17T15:21:16+00:00",
-    "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-    "category": "其他"
-  },
-  {
-    "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-    "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-17T14:30:22+00:00",
-    "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-    "category": "其他"
-  },
-  {
-    "title": "What artists taught us about creative tools in 2026",
-    "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
-    "source": "Google AI Blog",
-    "date": "2026-12-17T14:00:00+00:00",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-    "category": "AI 工具"
-  },
-  {
-    "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
-    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The",
-    "source": "MIT Technology Review",
-    "date": "2026-12-17T13:10:00+00:00",
-    "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
-    "category": "其他"
-  },
-  {
-    "title": "Why is the world so worried about China’s control of rare earths?",
-    "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right",
-    "source": "MIT Technology Review",
-    "date": "2026-12-17T11:00:00+00:00",
-    "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
-    "category": "其他"
   }
 ]
