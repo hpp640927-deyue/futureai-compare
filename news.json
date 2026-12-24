@@ -1,5 +1,29 @@
 [
   {
+    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+    "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-23T22:19:38+00:00",
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "category": "模型更新"
+  },
+  {
+    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+    "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the f",
+    "source": "TechCrunch AI",
+    "date": "2026-12-23T18:51:10+00:00",
+    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+    "category": "產業趨勢"
+  },
+  {
+    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+    "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-23T18:12:10+00:00",
+    "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+    "category": "其他"
+  },
+  {
     "title": "The problem with crop-based jet fuel",
     "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes? That’s the promise of some sustainable aviation fuels, or SAFs, which can be made fro",
     "source": "MIT Technology Review",
@@ -454,29 +478,5 @@
     "date": "2026-12-17T18:00:08+00:00",
     "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
     "category": "模型更新"
-  },
-  {
-    "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-    "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-17T17:42:57+00:00",
-    "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-    "category": "其他"
-  },
-  {
-    "title": "Introducing EmbeddingGemma for Biomedicine",
-    "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
-    "source": "Google AI Blog",
-    "date": "2026-12-17T17:00:00+00:00",
-    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-    "category": "其他"
-  },
-  {
-    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-    "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
-    "source": "Google AI Blog",
-    "date": "2026-12-17T17:00:00+00:00",
-    "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-    "category": "AI 工具"
   }
 ]
