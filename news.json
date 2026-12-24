@@ -1,5 +1,29 @@
 [
   {
+    "title": "Why tech made us feel insane this year",
+    "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-24T16:01:28+00:00",
+    "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+    "category": "產業趨勢"
+  },
+  {
+    "title": "Popular to-do app Things now works with ChatGPT and Claude",
+    "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-24T15:00:00+00:00",
+    "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+    "category": "模型更新"
+  },
+  {
+    "title": "AI is giving people an extreme case of future shock",
+    "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Clau",
+    "source": "MIT Technology Review",
+    "date": "2026-12-24T10:00:00+00:00",
+    "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+    "category": "其他"
+  },
+  {
     "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
     "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
     "source": "TechCrunch AI",
@@ -453,30 +477,6 @@
     "source": "TechCrunch AI",
     "date": "2026-12-17T18:29:37+00:00",
     "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-    "category": "模型更新"
-  },
-  {
-    "title": "Lovable now lets you vibe-code native iOS and Android apps",
-    "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-17T18:09:35+00:00",
-    "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-    "category": "AI 工具"
-  },
-  {
-    "title": "Meta’s Muse wants to be the voice of your app",
-    "summary": "The same model powering Muse's voice interactions is now available to developers.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-17T18:00:31+00:00",
-    "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-    "category": "模型更新"
-  },
-  {
-    "title": "Claude will now let you trigger tasks and write emails by voice",
-    "summary": "Claude can also now live translate a conversation with another person.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-17T18:00:08+00:00",
-    "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
     "category": "模型更新"
   }
 ]
