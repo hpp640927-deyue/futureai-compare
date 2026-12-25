@@ -1,5 +1,13 @@
 [
   {
+    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+    "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-24T22:32:42+00:00",
+    "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+    "category": "模型更新"
+  },
+  {
     "title": "Why tech made us feel insane this year",
     "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
     "source": "TechCrunch AI",
@@ -470,13 +478,5 @@
     "date": "2026-12-17T18:30:17+00:00",
     "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
     "category": "其他"
-  },
-  {
-    "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
-    "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-17T18:29:37+00:00",
-    "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-    "category": "模型更新"
   }
 ]
