@@ -1,5 +1,45 @@
 [
   {
+    "title": "Can a word-guessing game keep AI under control?",
+    "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-28T21:27:00+00:00",
+    "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "category": "模型更新"
+  },
+  {
+    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+    "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-28T20:33:01+00:00",
+    "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+    "category": "模型更新"
+  },
+  {
+    "title": "6 ways to stick to your 2027 resolutions with Search",
+    "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+    "source": "Google AI Blog",
+    "date": "2026-12-28T16:00:00+00:00",
+    "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+    "category": "其他"
+  },
+  {
+    "title": "This invisible light could make indoor air safer",
+    "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, o",
+    "source": "MIT Technology Review",
+    "date": "2026-12-28T10:00:00+00:00",
+    "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+    "category": "其他"
+  },
+  {
+    "title": "What’s next in space for 2027",
+    "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated sa",
+    "source": "MIT Technology Review",
+    "date": "2026-12-28T10:00:00+00:00",
+    "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+    "category": "其他"
+  },
+  {
     "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
     "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
     "source": "TechCrunch AI",
@@ -25,7 +65,7 @@
   },
   {
     "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-    "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+    "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
     "source": "TechCrunch AI",
     "date": "2026-12-26T21:30:32+00:00",
     "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
@@ -438,45 +478,5 @@
     "date": "2026-12-18T16:00:00+00:00",
     "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
     "category": "其他"
-  },
-  {
-    "title": "OpenAI adds live video chat to ChatGPT",
-    "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-18T16:00:00+00:00",
-    "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-    "category": "模型更新"
-  },
-  {
-    "title": "The Download: Changing Hollywood’s longevity narrative",
-    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. P",
-    "source": "MIT Technology Review",
-    "date": "2026-12-18T13:10:00+00:00",
-    "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
-    "category": "其他"
-  },
-  {
-    "title": "Why people aren’t always on board with longevity research",
-    "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you",
-    "source": "MIT Technology Review",
-    "date": "2026-12-18T10:00:00+00:00",
-    "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
-    "category": "其他"
-  },
-  {
-    "title": "The shocking methane math of the data center boom",
-    "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data c",
-    "source": "MIT Technology Review",
-    "date": "2026-12-18T10:00:00+00:00",
-    "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
-    "category": "其他"
-  },
-  {
-    "title": "Thinking Machines launches its real-time AI model in limited preview",
-    "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-18T01:32:25+00:00",
-    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-    "category": "模型更新"
   }
 ]
