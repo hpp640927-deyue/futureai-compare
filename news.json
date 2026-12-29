@@ -1,5 +1,53 @@
 [
   {
+    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+    "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-29T16:05:00+00:00",
+    "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+    "category": "產業趨勢"
+  },
+  {
+    "title": "AI will get cheaper to use, and pricier to build, in 2027",
+    "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-29T15:45:00+00:00",
+    "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+    "category": "其他"
+  },
+  {
+    "title": "60 of our biggest announcements in 2026",
+    "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+    "source": "Google AI Blog",
+    "date": "2026-12-29T15:00:00+00:00",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+    "category": "模型更新"
+  },
+  {
+    "title": "The latest AI news we announced in December 2026",
+    "summary": "Here are Google’s latest AI updates from December 2026",
+    "source": "Google AI Blog",
+    "date": "2026-12-29T15:00:00+00:00",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+    "category": "其他"
+  },
+  {
+    "title": "How will we know when we’ve found life beyond Earth?",
+    "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly ",
+    "source": "MIT Technology Review",
+    "date": "2026-12-29T10:00:00+00:00",
+    "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+    "category": "其他"
+  },
+  {
+    "title": "Four predictions for cybersecurity in 2027",
+    "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week ",
+    "source": "MIT Technology Review",
+    "date": "2026-12-29T10:00:00+00:00",
+    "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+    "category": "其他"
+  },
+  {
     "title": "AI’s gift to workers in 2027 could be more security holes to patch",
     "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
     "source": "TechCrunch AI",
@@ -430,53 +478,5 @@
     "date": "2026-12-20T17:26:34+00:00",
     "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
     "category": "產業趨勢"
-  },
-  {
-    "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-    "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-20T16:10:00+00:00",
-    "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-    "category": "其他"
-  },
-  {
-    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-    "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-    "source": "TechCrunch AI",
-    "date": "2026-12-19T20:43:28+00:00",
-    "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-    "category": "AI 工具"
-  },
-  {
-    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-    "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
-    "source": "TechCrunch AI",
-    "date": "2026-12-19T20:05:57+00:00",
-    "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-    "category": "AI 工具"
-  },
-  {
-    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-    "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-18T23:43:27+00:00",
-    "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-    "category": "其他"
-  },
-  {
-    "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-    "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-18T22:19:44+00:00",
-    "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-    "category": "其他"
-  },
-  {
-    "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-    "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-18T20:48:26+00:00",
-    "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-    "category": "模型更新"
   }
 ]
