@@ -1,5 +1,13 @@
 [
   {
+    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+    "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-28T22:30:28+00:00",
+    "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+    "category": "其他"
+  },
+  {
     "title": "Can a word-guessing game keep AI under control?",
     "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
     "source": "TechCrunch AI",
@@ -470,13 +478,5 @@
     "date": "2026-12-18T20:48:26+00:00",
     "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
     "category": "模型更新"
-  },
-  {
-    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-    "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
-    "source": "Google AI Blog",
-    "date": "2026-12-18T16:00:00+00:00",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-    "category": "其他"
   }
 ]
