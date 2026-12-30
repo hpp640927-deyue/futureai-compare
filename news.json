@@ -1,5 +1,37 @@
 [
   {
+    "title": "How to get the AI pop-ups in your Google Docs to go away",
+    "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+    "source": "TechCrunch AI",
+    "date": "2026-12-30T15:27:00+00:00",
+    "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+    "category": "模型更新"
+  },
+  {
+    "title": "Job titles of the future: Neural implant trainer",
+    "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlie",
+    "source": "MIT Technology Review",
+    "date": "2026-12-30T10:00:00+00:00",
+    "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+    "category": "其他"
+  },
+  {
+    "title": "Here are the climate highs and lows of 2026",
+    "summary": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening",
+    "source": "MIT Technology Review",
+    "date": "2026-12-30T10:00:00+00:00",
+    "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+    "category": "產業趨勢"
+  },
+  {
+    "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+    "summary": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in chief ",
+    "source": "MIT Technology Review",
+    "date": "2026-12-30T10:00:00+00:00",
+    "url": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
+    "category": "其他"
+  },
+  {
     "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
     "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
     "source": "TechCrunch AI",
@@ -446,37 +478,5 @@
     "date": "2026-12-21T14:52:36+00:00",
     "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
     "category": "其他"
-  },
-  {
-    "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
-    "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-21T14:34:10+00:00",
-    "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-    "category": "模型更新"
-  },
-  {
-    "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
-    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computi",
-    "source": "MIT Technology Review",
-    "date": "2026-12-21T13:10:00+00:00",
-    "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
-    "category": "其他"
-  },
-  {
-    "title": "The six worst technologies of 2026",
-    "summary": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the st",
-    "source": "MIT Technology Review",
-    "date": "2026-12-21T10:00:00+00:00",
-    "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
-    "category": "其他"
-  },
-  {
-    "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-    "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
-    "source": "TechCrunch AI",
-    "date": "2026-12-21T01:00:00+00:00",
-    "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-    "category": "AI 工具"
   }
 ]
